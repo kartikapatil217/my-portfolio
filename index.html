@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Java Full Stack Developer portfolio">
+  <title>Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">My<span>Portfolio</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Kartika Patil</span></h1>
+        <h2>Java Full Stack Developer</h2>
+        <p class="intro">I'm a final-year Computer Engineering student who enjoys building useful applications and learning through hands-on projects.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View My Work</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="code-card"><span>public class</span><br> Developer {<br>
+          &nbsp; learn();<br>&nbsp; build();<br>&nbsp; improve();<br>}
+        </div>
+        <div class="sparkle">✦</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">A LITTLE ABOUT ME</p>
+      <h2>About Me</h2>
+      <p class="section-text">I'm a Computer Engineering student interested in Java Full Stack Development. I have been building my skills in Java, SQL, HTML, CSS and JavaScript through coursework and personal projects. I enjoy solving problems, exploring new tools and turning ideas into working applications. I'm currently looking for opportunities to learn, contribute and gain practical experience.</p>
+    </section>
+
+    <section class="section tinted" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">Java</div>
+        <div class="skill">CSS</div><div class="skill">JavaScript</div>
+        <div class="skill">SQL / MySQL</div><div class="skill">Spring Boot <small>(learning)</small></div>
+        <div class="skill">Git & GitHub </div>
+        <div class="skill">Problem Solving</div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+      <h2>Featured Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon">✦</div>
+          <h3>MyResumo – Resume & Skill Gap Tool</h3>
+          <p>A project focused on helping users create resumes and explore skill gaps.</p>
+          <p class="tags">Streamlit · Python</p>
+         
+        </article>
+        <article class="project-card">
+          <div class="project-icon">⌘</div>
+          <h3>Bank Management System</h3>
+          <p>Developed a Bank Management System using Java and Swing to manage basic banking operations through a simple graphical user interface. The application allows users to perform operations such as creating accounts, checking account details, depositing money, and withdrawing money. This project helped me improve my Java programming, object-oriented programming, and GUI development skills.</p>
+          <p class="tags">Java · Swing</p>
+          
+        </article>
+        <article class="project-card">
+          <div class="project-icon">◎</div>
+          <h3>Store Rating Application</h3>
+          <p>Developed a web-based application that allows users to explore stores, submit ratings, and view average ratings. Implemented role-based access for Admin, Normal Users, and Store Owners, along with secure authentication and database managemen</p>
+          <p class="tags">Node.js · Express · MySQL</p>
+         
+        </article>
+      </div>
+      
+    </section>
+
+    <section class="section tinted" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Contact Me</h2>
+      <p class="section-text">Have a project, opportunity or question? I'd be happy to connect.</p>
+      <div class="contact-links">
+        <a href="mailto:patilkartika06@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/kartika-patil-080614291" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/kartikapatil217" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> [Kartika Patil] · Built with HTML, CSS & JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
